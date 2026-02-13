@@ -1,0 +1,16 @@
+{
+  "perfis": [
+    {
+      "id": 1,
+      "nome": "Lincon Ruan",
+      "idade": 17,
+      "rua": "Rua das Oliveiras",
+      "bairro": "Bateias",
+      "cep": "83648-000",
+      "escolaridade": "Ensino Superior Completo",
+      "escola": "Colegio Otalipio (CEOPA)",
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "conclusao": "2026-19"
+    }
+  ]
+}
